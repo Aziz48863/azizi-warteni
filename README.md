@@ -1,8 +1,8 @@
 <div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:00c853&height=220&section=header&text=Aziz%20Wzeteni&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=[Your%20field%20or%20specialty]&descAlignY=58&descAlign=50)
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:00c853&height=220&section=header&text=Aziz%20Wzeteni&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Embedded%20Systems&descAlignY=58&descAlign=50)
 
-### `[Your field or specialty]`
+### `Embedded Systems`
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/[ton-profil])
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[ton-email@exemple.com])
@@ -32,7 +32,7 @@ My goal is to become a [career goal].
 ## 🌐 What I Work On
 
 - 💻 [Domain 1, e.g. Web development]
-- 🔧 [Domain 2, e.g. Embedded systems]
+- 🔧 Embedded systems
 - 📊 [Domain 3, e.g. Data analysis]
 - 🎯 [Domain 4, e.g. Open-source projects]
 
